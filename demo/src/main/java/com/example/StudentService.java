@@ -2,8 +2,9 @@ package com.example;
 
 import java.util.Set;
 
-import static com.example.Pohlavie.Man;
-import static com.example.Pohlavie.Woman;
+import static com.example.Student.Pohlavie.Man;
+import static com.example.Student.Pohlavie.Woman;
+
 
 public class StudentService {
     private Set<Student> students;
@@ -17,8 +18,8 @@ public class StudentService {
         int pocetDievcat = 0;
 
         for(Student s: students){
-            if (s.sex == Man) pocetChlapcov++;
-            else if (s.sex == Woman) pocetDievcat++;
+            if (s.sex() == Man) pocetChlapcov++;
+            else if (s.sex() == Woman) pocetDievcat++;
     }
 
         return new PomerGenderov(pocetChlapcov, pocetDievcat);

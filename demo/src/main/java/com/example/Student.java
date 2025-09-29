@@ -1,12 +1,15 @@
 package com.example;
 
-public record Student(Long id;
-    String name;
-    String surname;
-    Gender sex;
-    LocalDate birthDate;
+import java.time.LocalDate;
+
+public record Student(
+        Long id,
+        String name,
+        String surname,
+        Pohlavie sex,
+        LocalDate birthDate
 ) {
-    public enum Pohlavie{
+    public enum Pohlavie {
         Man, Woman, Mutant
     }
 }
