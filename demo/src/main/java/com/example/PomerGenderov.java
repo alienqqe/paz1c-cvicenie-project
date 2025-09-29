@@ -6,10 +6,10 @@ public record PomerGenderov(int pocetChlapcov, int pocetDievcat) {
     }
 
     public double pomerDievcatKuChlapcam(){
-        return (double) pocetChlapcov / (double) total() ;
+        return (double) pocetDievcat / total();   // swapped
     }
 
     public double pomerChlapcovKDievcatam(){
-        return (double) pocetDievcat / (double) total() ;
+        return (double) pocetChlapcov / total();  // swapped
     }
 }
